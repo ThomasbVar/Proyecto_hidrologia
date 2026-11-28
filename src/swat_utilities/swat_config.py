@@ -417,7 +417,7 @@ def replace_line(line, value, method, ext, num_format):
                 # get the number of positions from num_format
                 n = int(num_format.split('.')[0])
                 # split string of numbers based on N and convert to float
-                nums = [float(num[i:i + n]) for i in range(0, len(num), n)]
+                nums = [float(x) for x in num.split()]
 
                 if method == 'replace':
                     new_value = [value for _ in nums]

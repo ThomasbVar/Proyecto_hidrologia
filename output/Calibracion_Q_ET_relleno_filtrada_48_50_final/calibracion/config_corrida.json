@@ -1,0 +1,127 @@
+{
+  "nombre": "Calibracion_Q_ET_relleno_filtrada_48_50_final",
+  "cuenca": "Río La Vieja",
+  "zip_cal": "../resources/Models/Cuenca_La_Vieja_Cal_clima_suelo_ok_pcp.zip",
+  "zip_val": "../resources/Models/Cuenca_La_Vieja_Val_clima_suelo_ok_pcp.zip",
+  "swat_exec": "SWAT_Rev681",
+  "estaciones": {
+    "q27010": "q27010.dat",
+    "q27040": "watout.dat",
+    "q27090": "q27090.dat",
+    "q27100": "q27100.dat"
+  },
+  "pesos": {
+    "q27040": 2.0,
+    "q27010": 1.5,
+    "q27090": 0.5,
+    "q27100": 0.5
+  },
+  "et_csv": "../resources/Observed/ET_MODIS_40subcuencas.csv",
+  "parametros": {
+    "CN2": [
+      [
+        -0.25,
+        0.25
+      ],
+      "multiply",
+      "mgt"
+    ],
+    "SOL_AWC": [
+      [
+        -0.25,
+        0.25
+      ],
+      "multiply",
+      "sol"
+    ],
+    "ESCO": [
+      [
+        0,
+        1
+      ],
+      "replace",
+      "hru"
+    ],
+    "GWQMN": [
+      [
+        0,
+        5000
+      ],
+      "replace",
+      "gw"
+    ],
+    "GW_REVAP": [
+      [
+        0.02,
+        0.2
+      ],
+      "replace",
+      "gw"
+    ],
+    "REVAPMN": [
+      [
+        0,
+        1000
+      ],
+      "replace",
+      "gw"
+    ],
+    "RCHRG_DP": [
+      [
+        0,
+        1
+      ],
+      "replace",
+      "gw"
+    ],
+    "ALPHA_BF": [
+      [
+        0,
+        1
+      ],
+      "replace",
+      "gw"
+    ],
+    "GW_DELAY": [
+      [
+        0,
+        500
+      ],
+      "replace",
+      "gw"
+    ],
+    "SURLAG": [
+      [
+        0.05,
+        24
+      ],
+      "replace",
+      "bsn"
+    ],
+    "CH_N2": [
+      [
+        0.01,
+        0.3
+      ],
+      "replace",
+      "rte"
+    ]
+  },
+  "modo": "final",
+  "poblacion": 48,
+  "generaciones": 50,
+  "n_hilos": 12,
+  "semilla": 1,
+  "periodo_cal": [
+    "2002-01-01",
+    "2010-12-31"
+  ],
+  "periodo_val": [
+    "2011-01-01",
+    "2018-12-31"
+  ],
+  "minutos_corrida": 166.4,
+  "fecha_ejecucion": "2026-12-06 22:20",
+  "n_pareto": 12,
+  "mejor_set": "m01"
+}

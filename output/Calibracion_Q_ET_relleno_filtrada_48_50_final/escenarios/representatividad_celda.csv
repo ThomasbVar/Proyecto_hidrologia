@@ -1,0 +1,6 @@
+celda_km,area_celda_km2,celdas_que_tocan_la_cuenca,rango_segun_posicion,celdas_mas_de_la_mitad_dentro,cuenca_/_celda,subcuencas_por_celda
+1,1,2917,2911-2926,2790,2785.2,0.0
+5,25,144,141-147,110,111.4,0.3
+10,100,44,42-46,28,27.9,0.9
+25,625,11,10-13,4,4.5,3.6
+50,2500,5,3-7,1,1.1,8.0

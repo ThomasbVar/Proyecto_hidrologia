@@ -1,0 +1,11 @@
+escenario,serie,anios_fuera_pct,anios_sobre,anios_bajo,primer_anio_fuera,meses_fuera_pct
+ssp245,P_cuenca_completa,0.0,0,0,,0.3
+ssp245,Tmax_cuenca_completa,100.0,24,0,2027,100.0
+ssp245,Tmin_cuenca_completa,100.0,0,24,2027,83.0
+ssp245,Q_q27040,0.0,0,0,,0.3
+ssp245,ET_cuenca_completa,0.0,0,0,,16.7
+ssp585,P_cuenca_completa,0.0,0,0,,0.3
+ssp585,Tmax_cuenca_completa,100.0,24,0,2027,100.0
+ssp585,Tmin_cuenca_completa,75.0,0,18,2027,64.2
+ssp585,Q_q27040,0.0,0,0,,0.3
+ssp585,ET_cuenca_completa,0.0,0,0,,13.9

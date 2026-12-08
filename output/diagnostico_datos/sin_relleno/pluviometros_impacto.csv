@@ -1,0 +1,4 @@
+pluviometro,año,faltante_en_pluviometro_mm,subcuencas,area_km2,equivale_sobre_cuenca_mm
+2,2007,1128,"[4, 5, 20, 21, 35, 36, 38, 40]",669,271
+2,2008,1209,"[4, 5, 20, 21, 35, 36, 38, 40]",669,291
+5,2012,253,"[10, 16, 27, 29]",180,16

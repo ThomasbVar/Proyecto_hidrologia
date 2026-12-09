@@ -3,7 +3,7 @@
 # Los valores que cambian entre corridas se editan únicamente en este archivo.
 
 CUENCA = 'Río La Vieja'
-NOMBRE = 'Calibracion_Q_ET_relleno_filtrada'            # nombre de la corrida; las salidas se guardan en ../output/NOMBRE/
+NOMBRE = 'Calibracion_Q_ET_relleno_filtrada_48_50_final'            # nombre de la corrida; las salidas se guardan en ../output/NOMBRE/
 
 # Modelo y datos (rutas relativas a la carpeta de los notebooks)
 ZIP_CAL = '../resources/Models/Cuenca_La_Vieja_Cal_clima_suelo_ok_pcp.zip'

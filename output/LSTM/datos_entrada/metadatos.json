@@ -1,0 +1,107 @@
+{
+  "cuenca": "Río La Vieja",
+  "estacion": "q27040",
+  "archivo_saveconc": "watout.dat",
+  "area_km2": 2785.1556200000005,
+  "subcuencas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "variables": [
+    "P_mm",
+    "Tmax_C",
+    "Tmin_C",
+    "Rad_MJm2",
+    "HR_frac",
+    "Viento_ms"
+  ],
+  "objetivos": [
+    "Q_mm",
+    "ET_mm"
+  ],
+  "periodos": {
+    "entrenamiento": [
+      "2000-01-01",
+      "2010-12-31"
+    ],
+    "validacion": [
+      "2011-01-01",
+      "2018-12-31"
+    ]
+  },
+  "zip_cal": "../resources/Models/Cuenca_La_Vieja_Cal_clima_suelo_ok_pcp.zip",
+  "zip_val": "../resources/Models/Cuenca_La_Vieja_Val_clima_suelo_ok_pcp.zip",
+  "et_csv": "../resources/Observed/ET_MODIS_40subcuencas.csv",
+  "estadisticas": {
+    "P_mm": {
+      "media": 6.105556704263186,
+      "desv": 8.435570491949253
+    },
+    "Tmax_C": {
+      "media": 22.55252279758277,
+      "desv": 1.4902952450930669
+    },
+    "Tmin_C": {
+      "media": 14.999717646159178,
+      "desv": 0.8183706168752947
+    },
+    "Rad_MJm2": {
+      "media": 17.026217902751466,
+      "desv": 3.914616117856631
+    },
+    "HR_frac": {
+      "media": 0.8089964723400394,
+      "desv": 0.05597632242093076
+    },
+    "Viento_ms": {
+      "media": 1.9212216705279546,
+      "desv": 0.4421052360785463
+    },
+    "Q_mm": {
+      "media": 3.6639916708647595,
+      "desv": 3.435293811766405
+    },
+    "ET_mm": {
+      "media": 3.026557153303946,
+      "desv": 0.34520342005050736
+    }
+  }
+}
